@@ -110,6 +110,7 @@ begin
   return jsonb_build_object('status','saved','message','Teacher or AI feedback is not yet enabled');
 end $$;
 revoke all on function public.submit_response(uuid,text,jsonb) from public;
+revoke all on function public.submit_response(uuid,text,jsonb) from anon;
 grant execute on function public.submit_response(uuid,text,jsonb) to authenticated;
 
 -- No student update/delete policies. Finalization, answer lookup, objective marking,
