@@ -1,0 +1,10 @@
+{
+  "name": "salik-upskill-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check web/app.js && node --check scripts/import-bank.mjs && node scripts/validate-bank.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
